@@ -1,15 +1,35 @@
 let pontos = 0;
 
-let perguntaAtual = {
-    codigo: "SELECT * FROM users",
-    resposta: "ataque"
-};
+let perguntas = [
+    {
+        codigo: "SELECT * FROM users",
+        resposta: "ataque"
+    },
+    {
+        codigo: "console.log('Olá mundo')",
+        resposta: "seguro"
+    },
+    {
+        codigo: "DROP TABLE clientes",
+        resposta: "ataque"
+    },
+    {
+        codigo: "let nome = 'Laysa';",
+        resposta: "seguro"
+    }
+];
 
-document.getElementById("codigo").innerText = perguntaAtual.codigo;
+let indice = 0;
+
+function mostrarPergunta() {
+    document.getElementById("codigo").innerText = perguntas[indice].codigo;
+}
+
+mostrarPergunta();
 
 function responder(tipo) {
 
-    if (tipo === perguntaAtual.resposta) {
+    if (tipo === perguntas[indice].resposta) {
 
         document.getElementById("resultado").innerText = "Correto!";
         pontos += 10;
@@ -24,11 +44,15 @@ function responder(tipo) {
 
 function proximaPergunta() {
 
-    perguntaAtual = {
-        codigo: "console.log('Olá mundo')",
-        resposta: "seguro"
-    };
+    indice++;
 
-    document.getElementById("codigo").innerText = perguntaAtual.codigo;
-    document.getElementById("resultado").innerText = "";
+    if (indice < perguntas.length) {
+
+        mostrarPergunta();
+        document.getElementById("resultado").innerText = "";
+
+    } else {
+
+        document.getElementById("codigo").innerText = "Fim do jogo!";
+    }
 }
