@@ -29,7 +29,11 @@ mostrarPergunta();
 
 function responder(tipo) {
 
-    if (tipo === perguntas[indice].resposta) {
+    let codigoAtual = perguntas[indice].codigo;
+
+    let resultadoDeteccao = detectarAtaque(codigoAtual);
+
+    if (tipo === resultadoDeteccao) {
 
         document.getElementById("resultado").innerText = "Correto!";
         pontos += 10;
