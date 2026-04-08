@@ -1,0 +1,14 @@
+{
+  "name": "the-glitch-hunter",
+  "version": "1.0.0",
+  "description": "Jogo de detecção de ataques em código",
+  "main": "script.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Laysa e Heitor",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
