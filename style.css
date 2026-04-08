@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #0f172a;
+    color: white;
+}
+
+.game {
+    margin-top: 50px;
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px;
+}
