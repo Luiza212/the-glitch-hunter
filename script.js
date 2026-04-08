@@ -14,7 +14,7 @@ let perguntas = [
         resposta: "ataque"
     },
     {
-        codigo: "let nome = 'Laysa';",
+        codigo: "let nome = 'Maria';",
         resposta: "seguro"
     }
 ];
