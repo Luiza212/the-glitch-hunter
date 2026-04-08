@@ -56,3 +56,26 @@ function proximaPergunta() {
         document.getElementById("codigo").innerText = "Fim do jogo!";
     }
 }
+
+function detectarAtaque(codigo) {
+
+    codigo = codigo.toLowerCase();
+
+    if (codigo.includes("drop")) {
+        return "ataque";
+    }
+
+    if (codigo.includes("delete")) {
+        return "ataque";
+    }
+
+    if (codigo.includes("select *")) {
+        return "ataque";
+    }
+
+    if (codigo.includes("<script>")) {
+        return "ataque";
+    }
+
+    return "seguro";
+}
